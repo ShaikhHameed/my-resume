@@ -1,0 +1,27 @@
+<style>
+@page {
+    size: A4;
+    margin: 12mm;
+}
+
+@media print {
+    body {
+        background: white !important;
+    }
+
+    body > div {
+        margin: 0 auto !important;
+        padding: 0 !important;
+        max-width: none !important;
+    }
+
+    section, li {
+        /* break-inside: avoid; */
+    }
+
+    a {
+        color: inherit !important;
+        text-decoration: none !important;
+    }
+}
+</style>
